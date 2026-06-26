@@ -1,0 +1,574 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Montserrat,sans-serif;
+}
+
+body{
+background:#f7f8fa;
+color:#222;
+}
+
+.container{
+width:1200px;
+max-width:95%;
+margin:auto;
+}
+
+header{
+background:#060606;
+position:sticky;
+top:0;
+z-index:100;
+box-shadow:0 2px 10px rgba(0,0,0,.18);
+color:#fff;
+}
+
+.header-top{
+min-height:88px;
+display:grid;
+grid-template-columns:210px minmax(260px,1fr) 170px 190px 210px;
+gap:18px;
+align-items:center;
+}
+
+.logo{
+font-size:28px;
+font-weight:800;
+line-height:1;
+letter-spacing:.5px;
+color:#ff6600;
+text-transform:uppercase;
+}
+
+.logo span{
+color:#fff;
+font-size:22px;
+}
+
+.site-search{
+display:flex;
+height:46px;
+width:100%;
+gap:0;
+}
+
+.site-search input{
+width:100%;
+border:2px solid #ff6600;
+border-right:0;
+border-radius:4px 0 0 4px;
+padding:0 18px;
+outline:none;
+}
+
+.site-search button{
+width:58px;
+border:none;
+background:#ff6600;
+color:#fff;
+border-radius:0 4px 4px 0;
+cursor:pointer;
+font-size:16px;
+height:46px;
+}
+
+.select-btn,
+.call-btn,
+.btn{
+background:#ff6600;
+color:#fff;
+text-decoration:none;
+font-weight:800;
+text-align:center;
+}
+
+.select-btn{
+padding:16px 18px;
+text-transform:uppercase;
+border-radius:2px;
+font-size:14px;
+}
+
+.quick-contacts,
+.region-box{
+display:flex;
+flex-direction:column;
+gap:7px;
+font-size:13px;
+line-height:1.2;
+}
+
+.quick-contacts a,
+.region-box a{
+color:#fff;
+text-decoration:none;
+}
+
+.region-box b{
+font-size:13px;
+}
+
+.region-box span{
+color:#eee;
+}
+
+.header-menu-wrap{
+border-top:1px solid rgba(255,255,255,.12);
+}
+
+.header-menu{
+min-height:42px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:20px;
+}
+
+nav{
+display:flex;
+gap:0;
+flex-wrap:wrap;
+}
+
+nav a{
+text-decoration:none;
+color:#fff;
+font-weight:700;
+font-size:13px;
+text-transform:uppercase;
+padding:13px 17px;
+border-right:1px solid rgba(255,255,255,.18);
+}
+
+nav a:first-child{
+padding-left:0;
+}
+
+nav a:hover,
+.header-icons a:hover{
+color:#ff6600;
+}
+
+.header-icons{
+display:flex;
+gap:16px;
+white-space:nowrap;
+font-size:13px;
+font-weight:700;
+}
+
+.header-icons a{
+color:#fff;
+text-decoration:none;
+}
+
+.hero{
+height:700px;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url("https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1600");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:30px;
+}
+
+.btn{
+padding:18px 35px;
+border-radius:8px;
+display:inline-block;
+}
+
+.hero-slider{
+margin-top:80px;
+height:650px;
+position:relative;
+overflow:hidden;
+}
+
+.slide{
+position:absolute;
+inset:0;
+opacity:0;
+transition:1s;
+}
+
+.slide.active{
+opacity:1;
+}
+
+.slide img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.overlay{
+position:absolute;
+inset:0;
+background:linear-gradient(90deg,rgba(0,0,0,.65),rgba(0,0,0,.22));
+z-index:1;
+}
+
+.slide-content{
+position:absolute;
+left:10%;
+top:50%;
+transform:translateY(-50%);
+color:white;
+z-index:2;
+max-width:700px;
+}
+
+.slide-content h1,
+.slide-content h2{
+font-size:64px;
+margin-bottom:20px;
+text-align:left;
+}
+
+.slide-content p{
+font-size:22px;
+}
+
+.catalog,
+.products,
+.advantages,
+.feedback{
+padding:100px 0;
+}
+
+.showcase-after-slider{
+background:#f0f0f0;
+padding-top:48px;
+padding-bottom:70px;
+}
+
+.catalog-small-title{
+font-size:11px;
+text-transform:uppercase;
+color:#ff6600;
+font-weight:700;
+margin-bottom:6px;
+}
+
+h2{
+text-align:center;
+margin-bottom:50px;
+font-size:42px;
+}
+
+.showcase-after-slider h2{
+text-align:left;
+font-size:22px;
+margin-bottom:34px;
+}
+
+.big-categories{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:28px 24px;
+}
+
+.big-category{
+height:160px;
+background:#dfe2e6 center/cover no-repeat;
+position:relative;
+text-decoration:none;
+overflow:hidden;
+box-shadow:0 10px 24px rgba(0,0,0,.08);
+}
+
+.big-category:before{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(90deg,rgba(255,255,255,.05),rgba(0,0,0,.05));
+}
+
+.big-category span{
+position:absolute;
+left:0;
+bottom:25px;
+min-width:195px;
+background:#fff;
+color:#222;
+padding:18px 30px 18px 55px;
+font-size:13px;
+line-height:1.12;
+text-transform:uppercase;
+font-weight:500;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.big-category b{
+font-weight:800;
+}
+
+.big-category i{
+position:absolute;
+left:18px;
+top:50%;
+width:28px;
+height:3px;
+background:#ff6600;
+transform:translateY(-50%);
+}
+
+.big-category-forklifts{background-image:url("../images/cat-forklifts.svg");}
+.big-category-warehouse{background-image:url("../images/cat-warehouse.svg");}
+.big-category-used{background-image:url("../images/cat-used.svg");}
+.big-category-parts{background-image:url("../images/cat-parts.svg");}
+.big-category-tires{background-image:url("../images/cat-tires.svg");}
+.big-category-service{background-image:url("../images/cat-service.svg");}
+
+.request-grid{
+margin-top:35px;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:18px 22px;
+}
+
+.request-card{
+height:82px;
+background:#fff;
+color:#222;
+text-decoration:none;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 22px;
+box-shadow:0 8px 20px rgba(0,0,0,.04);
+text-transform:uppercase;
+font-size:11px;
+line-height:1.25;
+transition:.2s;
+}
+
+.request-card b{
+font-weight:800;
+}
+
+.request-card strong{
+font-size:34px;
+line-height:1;
+color:#ff6600;
+font-weight:400;
+}
+
+.request-card.orange-card{
+background:#ff6600;
+color:#fff;
+}
+
+.request-card.orange-card strong{
+color:#fff;
+}
+
+.request-card:hover{
+transform:translateY(-3px);
+box-shadow:0 12px 28px rgba(0,0,0,.1);
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.product{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.product img{
+width:100%;
+height:240px;
+object-fit:cover;
+display:block;
+background:#eef1f4;
+}
+
+.product h3{
+padding:20px 20px 10px;
+}
+
+.product p{
+padding:0 20px;
+color:#666;
+}
+
+.product span{
+display:block;
+padding:15px 20px;
+font-weight:700;
+color:#ff6600;
+}
+
+.product button{
+margin:0 20px 20px;
+width:calc(100% - 40px);
+height:45px;
+background:#ff6600;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.adv-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+.adv-grid div{
+background:white;
+padding:40px;
+text-align:center;
+border-radius:15px;
+}
+
+.adv-grid h3{
+font-size:42px;
+color:#ff6600;
+}
+
+.feedback{
+background:#111;
+color:white;
+}
+
+form{
+max-width:600px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,
+textarea{
+padding:15px;
+border:none;
+border-radius:8px;
+}
+
+textarea{
+height:150px;
+resize:none;
+}
+
+form button{
+height:50px;
+background:#ff6600;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+footer{
+background:#000;
+color:#aaa;
+padding:25px;
+text-align:center;
+}
+
+@media(max-width:1120px){
+.header-top{
+grid-template-columns:180px minmax(230px,1fr) 160px;
+}
+.quick-contacts,
+.region-box{
+display:none;
+}
+.header-menu{
+flex-direction:column;
+align-items:flex-start;
+padding:10px 0;
+}
+}
+
+@media(max-width:992px){
+.product-grid{
+grid-template-columns:repeat(2,1fr);
+}
+.big-categories{
+grid-template-columns:1fr;
+}
+.request-grid{
+grid-template-columns:repeat(2,1fr);
+}
+.adv-grid{
+grid-template-columns:repeat(2,1fr);
+}
+.hero h1{
+font-size:42px;
+}
+.header-top{
+grid-template-columns:1fr;
+padding:16px 0;
+}
+.site-search{
+max-width:none;
+}
+.select-btn{
+max-width:220px;
+}
+}
+
+@media(max-width:768px){
+nav{
+display:none;
+}
+.header-icons{
+flex-wrap:wrap;
+}
+.product-grid,
+.adv-grid,
+.request-grid{
+grid-template-columns:1fr;
+}
+.hero{
+height:500px;
+}
+.hero-slider{
+height:450px;
+margin-top:40px;
+}
+.hero h1,
+.slide-content h1,
+.slide-content h2{
+font-size:32px;
+}
+.hero p,
+.slide-content p{
+font-size:18px;
+}
+h2{
+font-size:30px;
+}
+.big-category{
+height:140px;
+}
+.big-category span{
+min-width:175px;
+font-size:12px;
+}
+}
